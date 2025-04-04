@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎯 Guess the Number Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Guess the Number</h1>
+        <p>Select a difficulty level:</p>
+        <select id="difficulty" onchange="setDifficulty()">
+            <option value="10">Easy (1-10) 😊</option>
+            <option value="50">Medium (1-50) 🤔</option>
+            <option value="100">Hard (1-100) 😈</option>
+        </select>
+
+        <p id="rangeText">I'm thinking of a number between 1 and 10.</p>
+        
+        <input type="number" id="guessInput" placeholder="Enter your guess">
+        <button onclick="checkGuess()">Submit</button>
+
+        <p id="message"></p>
+        <p>Lives Left: <span id="lives">5</span></p>
+
+        <button id="restartBtn" onclick="restartGame()">Restart 🔄</button>
+    </div>
+
+    <audio id="correctSound" src="correct.mp3"></audio>
+    <audio id="wrongSound" src="wrong.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
